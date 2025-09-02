@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> 1st script</title>
+    </head>
+    <body>
+        <p id="demo"></p>
+        <p id="dem"></p>
+        <script>
+            let n1=5;
+            let n2=7;
+            add(n1,n2);
+function add(no1,no2){
+    alert("Sum is " +(no1+no2));
+}
+let id= "My age is " + 18;
+document.write(id +"<br>");
+
+
+const person = {fname:"John", lname:"Doe", age:25 ,prof : "it"};
+let txt = "";
+for (let x in person) {
+txt =txt+person[x] + " ";
+}
+
+document.getElementById("demo").innerHTML
+= txt;
+//For of:The JavaScript for of statement loops through the values of an iterable object.
+const cars = ["BMW", "Volvo", "Mini"];
+let text = "";
+for (let x of cars) {
+text =(text+ x ) + "<br>"
+}
+document.getElementById("dem").innerHTML = text;
+//from user
+let name=prompt("Enter your name");
+document.write(name+"<br>");
+let num1=prompt("Enter number ");//input as string
+num1=Number(num1);//convert to number
+let num2=parseFloat(prompt("Enter 2nd number"));
+ document.write( "Sum is " +sum(num1,num2)) +"<br>";
+function sum(y,z){
+    return y+z;
+}
+let numbers=[10,20,30,40,50];
+document.write( "<br>" + "sum" ,sumarray(numbers));
+function sumarray(A){
+    let s=0;
+    for(let i=0;i<A.length;i++){
+        s=s+A[i];
+    }
+    return s;}
+//sum of elemnt in an array user input as a string javascript
+let input=prompt("Enter number as string");
+let n=input.split(",").map(Number);//map(Number) convert to array of numberb 
+let su=n.reduce((acc,cur)=>acc+cur,0);// or can use for loop
+document.write("<br>" + su)
+        </script>
+</script>
+    </body>
+</html>
